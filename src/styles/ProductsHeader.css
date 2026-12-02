@@ -1,0 +1,133 @@
+.products-header {
+  position: relative;
+  overflow: hidden;
+  background: #f5ebdd;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.products-header-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+}
+
+.products-header-tagline {
+  color: #c79532;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.products-header h1 {
+  font-family: serif;
+  font-size: clamp(40px, 5vw, 68px);
+  font-weight: 500;
+  color: #6b321f;
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+
+.products-header h1 span {
+  color: #c79532;
+  font-style: italic;
+}
+
+.products-header-description {
+  font-size: 16px;
+  color: #6b321f;
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.products-breadcrumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #6b321f;
+}
+
+.breadcrumb-divider {
+  color: #c79532;
+}
+
+.breadcrumb-current {
+  color: #c79532;
+  font-weight: 600;
+}
+
+/* Decorative circles */
+
+.products-header-decoration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.decoration-circle {
+  position: absolute;
+  border: 1px solid rgba(199, 149, 50, 0.2);
+  border-radius: 50%;
+}
+
+.circle-one {
+  width: 300px;
+  height: 300px;
+  top: -120px;
+  right: -100px;
+}
+
+.circle-two {
+  width: 450px;
+  height: 450px;
+  top: -200px;
+  right: -150px;
+}
+
+.circle-three {
+  width: 250px;
+  height: 250px;
+  bottom: -120px;
+  left: -100px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .products-header {
+    min-height: 300px;
+    padding: 60px 6%;
+  }
+
+  .products-header-tagline {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .products-header h1 {
+    font-size: 42px;
+  }
+
+  .products-header-description {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .products-header {
+    min-height: 280px;
+    padding: 50px 5%;
+  }
+
+  .products-header h1 {
+    font-size: 36px;
+  }
+}

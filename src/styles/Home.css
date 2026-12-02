@@ -1,0 +1,328 @@
+
+/* ==============================
+   HOME PAGE
+============================== */
+
+.home-page {
+  width: 100%;
+  padding-top: 115px;
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 115px);
+  min-height: 700px;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #482008;
+}
+
+/* ==============================
+   HERO IMAGE
+============================== */
+
+.hero-image-wrapper {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+
+  animation: imagePopUp 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes imagePopUp {
+  from {
+    opacity: 0;
+    transform: translateY(100px) scale(1.08);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ==============================
+   DARK OVERLAY
+============================== */
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    rgba(25, 18, 12, 0.55),
+    rgba(25, 18, 12, 0.45)
+  );
+
+  z-index: 1;
+}
+
+/* ==============================
+   HERO CONTENT
+============================== */
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 950px;
+  padding: 0 30px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  animation: textPopDown 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes textPopDown {
+  from {
+    opacity: 0;
+    transform: translateY(-80px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==============================
+   EYEBROW
+============================== */
+
+.hero-eyebrow {
+  color: #c79532;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+/* ==============================
+   TITLE
+============================== */
+
+.hero-title {
+  color: #fffdf8;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(50px, 7vw, 100px);
+  font-weight: 400;
+
+  line-height: 0.95;
+  letter-spacing: -3px;
+
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+/* ==============================
+   DESCRIPTION
+============================== */
+
+.hero-description {
+  max-width: 700px;
+
+  color: rgba(255, 253, 248, 0.85);
+  font-size: 16px;
+  line-height: 1.8;
+
+  margin-bottom: 45px;
+}
+
+/* ==============================
+   SHOP BUTTON
+============================== */
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 18px 45px;
+
+  background: #c79532;
+  color: #482008;
+
+  text-decoration: none;
+  text-transform: uppercase;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  border-radius: 50px;
+
+  transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+  background: #fffdf8;
+  color: #6b321f;
+  transform: translateY(-3px);
+}
+
+/* ==============================
+   SLIDE INDICATORS
+============================== */
+
+.hero-indicators {
+  position: absolute;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.hero-dot {
+  width: 8px;
+  height: 8px;
+
+  background: #fffdf8;
+  border: none;
+  border-radius: 50%;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-dot.active {
+  width: 12px;
+  height: 12px;
+
+  background: transparent;
+  border: 2px solid #c79532;
+}
+
+.hero-dot:hover {
+  background: #c79532;
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: clamp(55px, 8vw, 85px);
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .hero-indicators {
+    bottom: 45px;
+  }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 768px) {
+  .home-page {
+    padding-top: 110px;
+  }
+
+  .hero-section {
+    min-height: 600px;
+    height: calc(100svh - 110px);
+  }
+
+  .hero-image {
+    object-position: center;
+  }
+
+  .hero-content {
+    padding: 0 25px;
+  }
+
+  .hero-eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+  }
+
+  .hero-title {
+    font-size: clamp(40px, 12vw, 65px);
+    letter-spacing: -1.5px;
+    line-height: 1;
+    margin-bottom: 22px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+  }
+
+  .hero-button {
+    padding: 15px 35px;
+    font-size: 11px;
+  }
+
+  .hero-indicators {
+    bottom: 35px;
+    gap: 12px;
+  }
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .hero-section {
+    min-height: 550px;
+  }
+}
+
+/* ==============================
+   REDUCED MOTION ACCESSIBILITY
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-image,
+  .hero-content {
+    animation: none;
+  }
+
+  .hero-button,
+  .hero-dot {
+    transition: none;
+  }
+}

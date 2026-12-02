@@ -1,0 +1,284 @@
+
+/* ==============================
+   WHY CHOOSE PMV
+============================== */
+
+.why-pmv-section {
+  width: 100%;
+  padding: 110px 7%;
+  background: #fffdf8;
+}
+
+/* ==============================
+   CONTAINER
+============================== */
+
+.why-pmv-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.why-pmv-header {
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto 70px;
+}
+
+.why-pmv-eyebrow {
+  display: inline-block;
+
+  color: #c79532;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+
+  margin-bottom: 20px;
+}
+
+.why-pmv-header h2 {
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: clamp(40px, 5vw, 65px);
+  font-weight: 400;
+  line-height: 1.1;
+
+  color: #6b321f;
+
+  margin-bottom: 20px;
+}
+
+.why-pmv-header h2 span {
+  display: block;
+  color: #c79532;
+}
+
+.why-pmv-header p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #80634e;
+}
+
+/* ==============================
+   GRID
+============================== */
+
+.why-pmv-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* ==============================
+   CARD
+============================== */
+
+.why-pmv-card {
+  position: relative;
+
+  padding: 35px 28px;
+
+  background: #f5ebdd;
+
+  border: 1px solid rgba(107, 50, 31, 0.08);
+  border-radius: 10px;
+
+  min-height: 300px;
+
+  display: flex;
+  flex-direction: column;
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.why-pmv-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 20px 40px rgba(72, 32, 8, 0.08);
+}
+
+/* ==============================
+   CARD TOP
+============================== */
+
+.why-pmv-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 40px;
+}
+
+.why-pmv-number {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+
+  color: #c79532;
+}
+
+.why-pmv-icon {
+  width: 48px;
+  height: 48px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(199, 149, 50, 0.4);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 23px;
+
+  color: #c79532;
+}
+
+/* ==============================
+   CARD TEXT
+============================== */
+
+.why-pmv-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.3;
+
+  color: #6b321f;
+
+  margin-bottom: 15px;
+}
+
+.why-pmv-card p {
+  font-size: 14px;
+  line-height: 1.8;
+
+  color: #80634e;
+
+  margin-bottom: 25px;
+}
+
+/* ==============================
+   BOTTOM LINE
+============================== */
+
+.why-pmv-line {
+  width: 45px;
+  height: 2px;
+
+  background: #c79532;
+
+  margin-top: auto;
+
+  transition: width 0.4s ease;
+}
+
+.why-pmv-card:hover .why-pmv-line {
+  width: 75px;
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 1100px) {
+  .why-pmv-section {
+    padding: 90px 5%;
+  }
+
+  .why-pmv-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .why-pmv-card {
+    min-height: 280px;
+  }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 768px) {
+  .why-pmv-section {
+    padding: 75px 6%;
+  }
+
+  .why-pmv-header {
+    margin-bottom: 45px;
+  }
+
+  .why-pmv-header h2 {
+    font-size: 42px;
+  }
+
+  .why-pmv-header p {
+    font-size: 14px;
+  }
+
+  .why-pmv-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .why-pmv-card {
+    min-height: 250px;
+    padding: 30px 25px;
+  }
+
+  .why-pmv-card-top {
+    margin-bottom: 30px;
+  }
+
+  .why-pmv-card h3 {
+    font-size: 25px;
+  }
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 480px) {
+  .why-pmv-section {
+    padding: 60px 20px;
+  }
+
+  .why-pmv-header h2 {
+    font-size: 36px;
+  }
+
+  .why-pmv-card {
+    min-height: 230px;
+    padding: 25px;
+  }
+
+  .why-pmv-card h3 {
+    font-size: 23px;
+  }
+}
+
+/* ==============================
+   REDUCED MOTION
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .why-pmv-card,
+  .why-pmv-line {
+    transition: none;
+  }
+
+  .why-pmv-card:hover {
+    transform: none;
+  }
+}

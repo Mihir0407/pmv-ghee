@@ -1,0 +1,57 @@
+
+.pinned-story {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 600px;
+  overflow: hidden;
+}
+
+.pinned-story__inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.pinned-story .story-step {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 60px 8%;
+  visibility: hidden;
+}
+
+@media (max-width: 768px) {
+  .pinned-story {
+    height: 100svh;
+    min-height: 550px;
+  }
+
+  .pinned-story .story-step {
+    padding: 35px 6%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pinned-story {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+  }
+
+  .pinned-story__inner {
+    height: auto;
+  }
+
+  .pinned-story .story-step {
+    position: relative;
+    inset: auto;
+    height: auto;
+    min-height: 350px;
+    visibility: visible;
+  }
+}

@@ -1,0 +1,324 @@
+
+/* ==============================
+   ABOUT PMV SECTION
+============================== */
+
+.about-preview {
+  width: 100%;
+  padding: 110px 7%;
+  background: #f5ebdd;
+  overflow: hidden;
+}
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.about-preview-container {
+  max-width: 1400px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+
+  gap: 90px;
+}
+
+/* ==============================
+   IMAGE
+============================== */
+
+.about-image-side {
+  width: 100%;
+}
+
+.about-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 550px;
+
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.about-image {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  display: block;
+
+  transition: transform 0.7s ease;
+}
+
+.about-image-wrapper:hover .about-image {
+  transform: scale(1.04);
+}
+
+/* ==============================
+   YEAR BADGE
+============================== */
+
+.about-year-badge {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+
+  width: 105px;
+  height: 105px;
+
+  border-radius: 50%;
+
+  background: #6b321f;
+  color: #fffdf8;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid #c79532;
+}
+
+.about-year-badge span {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #c79532;
+}
+
+.about-year-badge strong {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+/* ==============================
+   CONTENT
+============================== */
+
+.about-content {
+  max-width: 600px;
+}
+
+.about-eyebrow {
+  display: inline-block;
+
+  color: #c79532;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+
+  margin-bottom: 25px;
+}
+
+.about-content h2 {
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: clamp(40px, 4.5vw, 62px);
+  font-weight: 400;
+  line-height: 1.15;
+
+  color: #6b321f;
+
+  margin-bottom: 25px;
+}
+
+.about-content h2 span {
+  display: block;
+  color: #c79532;
+}
+
+/* ==============================
+   DIVIDER
+============================== */
+
+.about-divider {
+  width: 80px;
+  height: 2px;
+
+  background: #c79532;
+
+  margin-bottom: 30px;
+}
+
+/* ==============================
+   PARAGRAPHS
+============================== */
+
+.about-content p {
+  font-size: 15px;
+  line-height: 2;
+
+  color: #80634e;
+
+  margin-bottom: 20px;
+}
+
+/* ==============================
+   BUTTON
+============================== */
+
+.about-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  margin-top: 15px;
+
+  padding: 16px 25px;
+
+  background: #6b321f;
+  color: #fffdf8;
+
+  text-decoration: none;
+
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+
+  border-radius: 4px;
+
+  transition: all 0.3s ease;
+}
+
+.about-button span {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.about-button:hover {
+  background: #c79532;
+  color: #482008;
+}
+
+.about-button:hover span {
+  transform: translateX(5px);
+}
+
+/* ==============================
+   TABLET
+============================== */
+
+@media (max-width: 1100px) {
+  .about-preview {
+    padding: 90px 5%;
+  }
+
+  .about-preview-container {
+    gap: 50px;
+  }
+
+  .about-image-wrapper {
+    height: 450px;
+  }
+
+  .about-content h2 {
+    font-size: 45px;
+  }
+
+  .about-content p {
+    font-size: 14px;
+  }
+}
+
+/* ==============================
+   MOBILE
+============================== */
+
+@media (max-width: 768px) {
+  .about-preview {
+    padding: 75px 6%;
+  }
+
+  .about-preview-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-image-wrapper {
+    height: 400px;
+  }
+
+  .about-content {
+    max-width: 100%;
+  }
+
+  .about-content h2 {
+    font-size: 42px;
+  }
+
+  .about-content p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 480px) {
+  .about-preview {
+    padding: 60px 20px;
+  }
+
+  .about-image-wrapper {
+    height: 320px;
+  }
+
+  .about-year-badge {
+    width: 85px;
+    height: 85px;
+
+    bottom: 15px;
+    left: 15px;
+  }
+
+  .about-year-badge strong {
+    font-size: 23px;
+  }
+
+  .about-content h2 {
+    font-size: 35px;
+  }
+
+  .about-eyebrow {
+    letter-spacing: 4px;
+  }
+
+  .about-button {
+    padding: 14px 20px;
+  }
+}
+
+/* ==============================
+   REDUCED MOTION
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-image,
+  .about-button {
+    transition: none;
+  }
+
+  .about-image-wrapper:hover .about-image {
+    transform: none;
+  }
+}
+.about-story-image {
+  height: 500px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .about-story-image {
+    height: 350px;
+  }
+}

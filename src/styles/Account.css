@@ -1,0 +1,378 @@
+
+.account-page {
+  min-height: 75vh;
+  padding: 140px 5% 80px;
+  background: #fffdf8;
+}
+
+.account-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.account-heading {
+  margin-bottom: 35px;
+}
+
+.account-eyebrow {
+  color: #c79532;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.account-heading h1 {
+  color: #6b321f;
+  font-family: Georgia, serif;
+  font-size: 40px;
+  margin: 8px 0;
+}
+
+.account-heading > p:last-child,
+.account-section-description {
+  color: #81766d;
+  font-size: 14px;
+}
+
+.account-layout {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.account-sidebar,
+.account-content {
+  background: #fff;
+  border: 1px solid #eee6dc;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.account-user-card {
+  text-align: center;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #eee6dc;
+}
+
+.account-avatar {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #6b321f;
+  color: #fffdf8;
+  font-family: Georgia, serif;
+  font-size: 27px;
+}
+
+.account-user-card h3 {
+  color: #482008;
+  font-size: 17px;
+  margin: 0 0 6px;
+}
+
+.account-user-card p {
+  color: #81766d;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.account-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding-top: 20px;
+}
+
+.account-navigation button {
+  border: 0;
+  background: transparent;
+  color: #62564c;
+  padding: 13px 14px;
+  text-align: left;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.account-navigation button:hover,
+.account-navigation button.active {
+  background: #f5ebdd;
+  color: #6b321f;
+  font-weight: 700;
+}
+
+.account-navigation button.account-logout {
+  color: #b42318;
+  margin-top: 10px;
+}
+
+.account-content {
+  min-height: 450px;
+}
+
+.account-content h2 {
+  color: #6b321f;
+  font-family: Georgia, serif;
+  font-size: 27px;
+  margin: 0 0 10px;
+}
+
+.account-section-description {
+  margin-bottom: 25px;
+}
+
+.account-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 25px 0 35px;
+}
+
+.account-summary-card {
+  background: #f5ebdd;
+  padding: 22px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.account-summary-card span {
+  color: #806c5d;
+  font-size: 13px;
+}
+
+.account-summary-card strong {
+  color: #6b321f;
+  font-family: Georgia, serif;
+  font-size: 30px;
+}
+
+.account-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.account-section-heading h3 {
+  color: #482008;
+  font-size: 17px;
+}
+
+.account-section-heading button {
+  border: 0;
+  background: transparent;
+  color: #9b6c1d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.account-order-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 0;
+  border-top: 1px solid #eee6dc;
+}
+
+.account-order-row strong,
+.account-order-card strong {
+  color: #482008;
+  font-size: 14px;
+}
+
+.account-order-row p,
+.account-order-card p {
+  color: #81766d;
+  font-size: 13px;
+  margin: 6px 0;
+}
+
+.account-order-row small {
+  color: #a49a90;
+  font-size: 12px;
+}
+
+.account-order-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 9px;
+}
+
+.order-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.order-status.processing {
+  background: #fff1d6;
+  color: #95620b;
+}
+
+.order-status.delivered {
+  background: #e7f4e8;
+  color: #34733b;
+}
+
+.order-status.shipped {
+  background: #e8f0f8;
+  color: #315e91;
+}
+
+.order-status.confirmed {
+  background: #f0eafa;
+  color: #6941a5;
+}
+
+.account-order-card {
+  padding: 20px;
+  border: 1px solid #eee6dc;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.account-order-card-top,
+.account-order-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.account-order-card-bottom {
+  border-top: 1px solid #eee6dc;
+  margin-top: 15px;
+  padding-top: 15px;
+}
+
+.account-profile-form {
+  max-width: 550px;
+}
+
+.account-profile-field {
+  margin-bottom: 20px;
+}
+
+.account-profile-field label {
+  display: block;
+  color: #482008;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.account-profile-field input {
+  width: 100%;
+  height: 46px;
+  padding: 0 13px;
+  border: 1px solid #e3d8ca;
+  border-radius: 6px;
+  background: #fffdf8;
+  color: #482008;
+  outline: none;
+}
+
+.account-profile-field input:disabled {
+  background: #f8f5f0;
+  color: #81766d;
+}
+
+.account-save-btn,
+.account-cancel-btn {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.account-save-btn {
+  background: #6b321f;
+  color: #fffdf8;
+}
+
+.account-save-btn:hover {
+  background: #482008;
+}
+
+.account-cancel-btn {
+  background: #eee6dc;
+  color: #482008;
+}
+
+.account-profile-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.account-success-message {
+  padding: 10px 13px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  background: #e7f4e8;
+  color: #34733b;
+  font-size: 13px;
+}
+
+@media (max-width: 800px) {
+  .account-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .account-sidebar {
+    padding: 20px;
+  }
+
+  .account-navigation {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .account-navigation button.account-logout {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .account-page {
+    padding: 110px 15px 50px;
+  }
+
+  .account-heading h1 {
+    font-size: 32px;
+  }
+
+  .account-sidebar,
+  .account-content {
+    padding: 18px;
+  }
+
+  .account-summary-grid {
+    gap: 10px;
+  }
+
+  .account-summary-card {
+    padding: 15px;
+  }
+
+  .account-order-row {
+    align-items: flex-start;
+  }
+
+  .account-order-card-top,
+  .account-order-card-bottom {
+    align-items: flex-start;
+  }
+}

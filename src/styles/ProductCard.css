@@ -1,0 +1,127 @@
+.product-card {
+  background: #fffdf8;
+  border: 1px solid rgba(107, 50, 31, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(107, 50, 31, 0.1);
+}
+
+.product-card-image {
+  width: 100%;
+  height: 300px;
+  background: #f5ebdd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 20px;
+  transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-card-image img {
+  transform: scale(1.05);
+}
+
+.product-card-content {
+  padding: 24px;
+}
+
+.product-card-content h3 {
+  color: #6b321f;
+  font-size: 23px;
+  font-family: serif;
+  margin-bottom: 12px;
+}
+
+.product-card-description {
+  color: #786457;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.product-weight-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.weight-option {
+  border: 1px solid #d9c6aa;
+  background: transparent;
+  color: #6b321f;
+  padding: 9px 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.weight-option:hover {
+  border-color: #c79532;
+}
+
+.weight-option.active {
+  background: #6b321f;
+  color: #fffdf8;
+  border-color: #6b321f;
+}
+
+.product-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.product-price span {
+  color: #6b321f;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.add-to-cart-btn {
+  background: #6b321f;
+  color: #fffdf8;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background: #c79532;
+  color: #fff;
+}
+
+@media (max-width: 480px) {
+  .product-card-image {
+    height: 240px;
+  }
+
+  .product-card-content {
+    padding: 18px;
+  }
+
+  .product-card-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .add-to-cart-btn {
+    width: 100%;
+  }
+}
