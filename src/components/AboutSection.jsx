@@ -1,5 +1,5 @@
-
 import "../styles/AboutSection.css";
+import aboutImage from "../assets/images/about-pmv.jpeg";
 
 function AboutSection() {
   return (
@@ -10,7 +10,7 @@ function AboutSection() {
         <div className="about-image-side">
           <div className="about-image-wrapper">
             <img
-              src="/about-pmv.jpg"
+              src={aboutImage}
               alt="PMV Ghee heritage"
               className="about-image"
             />

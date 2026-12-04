@@ -45,3 +45,23 @@ body {
     font-size: 16px;
   }
 }
+/* Prevent unwanted horizontal overflow */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+html,
+body {
+  overflow-x: clip;
+}

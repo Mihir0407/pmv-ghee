@@ -283,3 +283,16 @@
     transition: none;
   }
 }
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 900px;
+  box-sizing: border-box;
+
+  padding: 100px 7%;
+
+  color: #fffdf8;
+  animation: heroContentFade 0.8s ease;
+}
